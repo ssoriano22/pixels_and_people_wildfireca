@@ -10,7 +10,7 @@ This repository contains files related to the final blog post project "Pixels an
 
 CALFIRE fire perimeter data was used to confirm the recorded boundaries of these two fires in 2025.
 
-![Photo from the Eaton Fire (Toohey 2025).](../../images/eaton.jpeg)
+![Photo from the Eaton Fire (Toohey 2025).](images/eaton.jpeg)
 
 ## Highlights
 
@@ -24,11 +24,14 @@ The below directory tree maps out the layout of this repository:
 ```
 .
 ├── .gitignore
-│   └── data
-│       ├── California_Historic_Fire_Perimeters_7724575715026190580
-│       ├── landsat8-2025-02-23-palisades-eaton.nc
-│       └── MetadataFRAP_CAHistoricalFirePerimeters.pdf
-├── hwk4-task2-false-color-Soriano.ipynb
+├── data                            # All data in .gitignore file
+│   ├── California_Historic_Fire_Perimeters_7724575715026190580
+│   ├── EJI_2024_California
+│   ├── landsat8-2025-02-23-palisades-eaton.nc
+│   └── MetadataFRAP_CAHistoricalFirePerimeters.pdf
+├── images                          # Image used in notebook and README.md
+│   └── eaton.jpeg
+├── pixels_people_wildfireca.ipynb  # Analysis Notebook
 └── README.md
 ```
 
