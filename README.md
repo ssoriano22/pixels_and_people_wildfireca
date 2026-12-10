@@ -1,4 +1,4 @@
-# Pixels and People: Mapping California Wildfire Impacts
+# Pixels & People: Mapping California Wildfire Impacts
 
 ## Description
 
